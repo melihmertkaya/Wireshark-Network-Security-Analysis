@@ -1,7 +1,23 @@
-# Lab 01 — ARP & MAC Address Analysis
+<div align="center">
+
+# Wireshark Network Security Analysis
+
+**LAB 01 · ARP & MAC Address Analysis**
+
+![Wireshark: Packet Analysis](https://img.shields.io/static/v1?label=Wireshark&message=Packet%20Analysis&color=1679A7&style=flat-square) ![Protocol: ARP](https://img.shields.io/static/v1?label=Protocol&message=ARP&color=2563EB&style=flat-square) ![Environment: Windows](https://img.shields.io/static/v1?label=Environment&message=Windows&color=0078D4&style=flat-square)
+
+[Objective](#objective) · [Display filters](#wireshark-display-filters) · [Packet analysis](#packet-analysis) · [Findings](#key-findings) · [Security implications](#security-implications)
+
+</div>
+
+---
 
 ## Objective
 Analyze real ARP traffic using Wireshark, identify IPv4-to-MAC address resolution, distinguish broadcast requests from unicast replies, and establish a baseline for network security investigations.
+
+| 2 matching frames | 42 bytes per frame | 56.2 µs capture interval |
+|:---:|:---:|:---:|
+| ARP request & reply | Captured Ethernet frames | Not network latency |
 
 ## Lab Environment
 - Platform: Windows, Wireshark
@@ -79,3 +95,13 @@ This lab demonstrates practical analysis of a successful ARP exchange on a local
 
 ## Evidence & Privacy
 The included screenshots are redacted copies of the actual captured frames. Device MAC addresses, MAC-derived aliases, and raw packet bytes are masked; private IPv4 addresses and packet evidence needed for the analysis are retained. The original PCAP was not supplied, so the findings are limited to the screenshots.
+
+---
+
+<div align="center">
+
+**Melih Mert Kaya** · Network & Cybersecurity Portfolio
+
+[Enterprise Networking](https://github.com/melihmertkaya/enterprise-network-security-lab) · [Packet Analysis](https://github.com/melihmertkaya/Wireshark-Network-Security-Analysis) · [SOC Monitoring](https://github.com/melihmertkaya/Splunk-SIEM-SOC-Monitoring)
+
+</div>
